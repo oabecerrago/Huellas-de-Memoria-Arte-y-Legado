@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Huellas de Memoria</title>
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<!-- Turn.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/turn.js/4.1.0/turn.min.js"></script>
+
+<style>
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background: #ddd;
+}
+
+/* Contenedor del libro */
+#flipbook {
+    width: 100vw;
+    height: 100vh;
+}
+
+/* Cada página */
+.page {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+}
+</style>
+
+</head>
+<body>
+
+<div id="flipbook">
+    <div class="page" style="background-image: url('paginas/pagina1.jpg');"></div>
+    <div class="page" style="background-image: url('paginas/pagina2.jpg');"></div>
+    <div class="page" style="background-image: url('paginas/pagina3.jpg');"></div>
+    <div class="page" style="background-image: url('paginas/pagina4.jpg');"></div>
+    <!-- ...continúas hasta pagina56.jpg -->
+</div>
+
+<script>
+$("#flipbook").turn({
+    width: "100%",
+    height: "100%",
+    autoCenter: true,
+    elevation: 100,
+    gradients: true,
+    duration: 1000, // duración de la animación
+    display: "double" // libro abierto
+});
+</script>
+
+</body>
+</html>
